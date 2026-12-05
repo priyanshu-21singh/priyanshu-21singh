@@ -26,7 +26,7 @@
 
 Backend engineer at **RoadKing** — building core services for a fleet management platform that handles trips, tolls, expenses, wallets, and reporting for vehicles running on the road every day.
 
-- 🛠️ Currently shipping on **[fleet-core](https://github.com/RoadKing-Fleet/fleet-core)** — TypeScript / Node.js backend on Prisma + PostgreSQL, deployed on AWS
+- 🛠️ Currently shipping on **fleet-core** — TypeScript / Node.js backend on Prisma + PostgreSQL, deployed on AWS
 - 🎓 B.S., IIT Guwahati
 - 📍 Based in Bangalore
 - 🌱 Sharpening **system design**, **DB performance**, and **API architecture**
@@ -66,7 +66,7 @@ Backend engineer at **RoadKing** — building core services for a fleet manageme
 
 ## 🚀 What I've Shipped at RoadKing
 
-Highlights from my work on **[fleet-core](https://github.com/RoadKing-Fleet/fleet-core)** — the backend powering RoadKing's fleet management platform:
+Highlights from my work on **fleet-core** — the backend powering RoadKing's fleet management platform:
 
 - **Excel reporting system** — built export endpoints for wallet-transactions, ledger-point, company-account, miscellaneous-expense, and toll modules, with Zod-validated schemas, dark-blue header styling, and clean filename conventions
 - **Bulk create APIs** — all-or-nothing transaction endpoints for trip expenses, toll, tyre, trip charges, and trips; consistent validation and error handling
@@ -90,23 +90,23 @@ Highlights from my work on **[fleet-core](https://github.com/RoadKing-Fleet/flee
   <tbody>
     <tr>
       <td><a href="https://github.com/priyanshu-21singh/multi-agent-writer"><b>multi-agent-writer</b></a></td>
-      <td>Multi-agent writing system</td>
-      <td>Python</td>
+      <td>Four AI agents research, write, fact-check and critique an article, with a human approval step</td>
+      <td>Python · LangGraph · FastAPI · Next.js · Llama 3</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/priyanshu-21singh/Book-recommendation"><b>Book-recommendation</b></a></td>
+      <td>Hybrid book recommender (KNN + TF-IDF) on 487K ratings, with explained picks</td>
+      <td>Python · scikit-learn · pandas · Streamlit</td>
     </tr>
     <tr>
       <td><a href="https://github.com/priyanshu-21singh/cpp-proxy-server"><b>cpp-proxy-server</b></a></td>
-      <td>HTTP proxy server from scratch</td>
-      <td>C++</td>
+      <td>Forward and reverse HTTP/HTTPS proxy with async I/O and load balancing</td>
+      <td>C++ · Boost.Asio</td>
     </tr>
     <tr>
       <td><a href="https://github.com/priyanshu-21singh/event-loop-sim"><b>event-loop-sim</b></a></td>
       <td>Visualizing the JavaScript event loop</td>
-      <td>TypeScript</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/priyanshu-21singh/spotify-clone-project"><b>spotify-clone-project</b></td>
-      <td>Spotify UI clone</td>
-      <td>JavaScript</td>
+      <td>TypeScript · React</td>
     </tr>
   </tbody>
 </table>
@@ -116,14 +116,14 @@ Highlights from my work on **[fleet-core](https://github.com/RoadKing-Fleet/flee
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=priyanshu-21singh&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub Stats"/>
-  <img height="170em" src="https://github-readme-streak-stats.demolab.com/?user=priyanshu-21singh&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=priyanshu-21singh&theme=tokyonight" alt="GitHub Stats"/>
+  <img height="170em" src="https://streak-stats.demolab.com/?user=priyanshu-21singh&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshu-21singh&layout=compact&theme=tokyonight&hide_border=true&exclude_repo=competitive-programming,codechef,LeetCode,50DAYSDSA,TLE-BINARY-SEARCH,DSA-ASSIGNMENT-3,LINKED-LIST-,Array,CODEFORCE-CONTEST-QUESTION,SQL,DSA-PROJECT,Web-Development,DATASCIENCE,Backend,spotify-clone-project" alt="Top Languages"/>
+  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=priyanshu-21singh&theme=tokyonight" alt="Top Languages"/>
 </div>
 
 ---
