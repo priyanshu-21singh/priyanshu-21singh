@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Priyanshu+Singh;Backend+Engineer+%40+RoadKing;IIT+Guwahati+%7C+Building+fleet+systems" alt="Typing SVG" />
+<h2>Hi, I'm Priyanshu Singh</h2>
+<p>Backend Engineer @ RoadKing · IIT Guwahati · Building fleet systems</p>
 
 <br/>
 
@@ -29,7 +30,7 @@
 Backend engineer at **RoadKing** — building core services for a fleet management platform that handles trips, tolls, expenses, wallets, and reporting for vehicles running on the road every day.
 
 - 🛠️ Currently shipping on **[fleet-core](https://github.com/RoadKing-Fleet/fleet-core)** — TypeScript / Node.js backend on Prisma + PostgreSQL, deployed on AWS
-- 🎓 B.Tech, IIT Guwahati
+- 🎓 B.S., IIT Guwahati
 - 📍 Based in Bangalore
 - 🌱 Sharpening **system design**, **DB performance**, and **API architecture**
 - 🎯 Competitive-programming roots — I still poke at LeetCode and CodeChef
